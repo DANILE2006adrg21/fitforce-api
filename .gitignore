@@ -1,0 +1,134 @@
+﻿# =========================================================================
+# .gitignore para FitForce API (.NET / ASP.NET Core)
+# =========================================================================
+
+# =====================
+# Directorios de Build
+# =====================
+bin/
+obj/
+out/
+publish/
+.publish/
+
+# =====================
+# Visual Studio
+# =====================
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# =====================
+# Archivos de caché
+# =====================
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# =====================
+# NuGet
+# =====================
+*.nupkg
+*.snupkg
+**/packages/*
+!**/packages/build/
+
+# =====================
+# Archivos de configuración local (SENSIBLES)
+# =====================
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+*.Development.json
+
+# =====================
+# Archivos de log
+# =====================
+*.log
+logs/
+*.logs
+
+# =====================
+# Archivos temporales
+# =====================
+*.tmp
+*.temp
+*.cache
+~$*
+
+# =====================
+# Bases de datos locales
+# =====================
+*.mdf
+*.ldf
+*.ndf
+*.sqlite
+*.db
+
+# =====================
+# Archivos del sistema operativo
+# =====================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+
+# =====================
+# Archivos de pruebas
+# =====================
+TestResults/
+*.coverage
+*.coveragexml
+coverage/
+
+# =====================
+# Archivos de publicación (binarios)
+# =====================
+*.exe
+!ILMerge.exe
+*.pdb
+
+# =====================
+# Docker (archivos locales)
+# =====================
+docker-compose.override.yml
+.docker/
+
+# =====================
+# Otros
+# =====================
+*.bak
+*.swp
+*.orig
+
+# =====================
+# IMPORTANTE: NO ignorar estos archivos
+# =====================
+!.gitignore
+!.gitkeep
+!appsettings.json
+!Dockerfile
+!.dockerignore
+!render.yaml
+!README.md

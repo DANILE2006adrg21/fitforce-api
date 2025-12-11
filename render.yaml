@@ -1,0 +1,21 @@
+# =========================================================================
+# render.yaml - Configuración de despliegue para Render.com
+# Este archivo define cómo Render debe construir y ejecutar la aplicación
+# =========================================================================
+
+services:
+  - type: web
+    name: fitforce-api
+    env: docker
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    # Plan gratuito de Render
+    plan: free
+    # Health check para verificar que la API está funcionando
+    healthCheckPath: /health
+    # Variables de entorno (configura la contraseña real en Render Dashboard)
+    envVars:
+      - key: ASPNETCORE_ENVIRONMENT
+        value: Production
+      - key: ConnectionStrings__DefaultConnection
+        sync: false  # Indica que se debe configurar manualmente en Render

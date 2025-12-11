@@ -1,0 +1,55 @@
+# =========================================================================
+# .dockerignore para FitForce API
+# Excluye archivos innecesarios del contexto de Docker para builds más rápidos
+# =========================================================================
+
+# Directorios de build
+bin/
+obj/
+out/
+
+# Directorios de IDE
+.vs/
+.vscode/
+.idea/
+
+# Archivos de usuario de Visual Studio
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Archivos de configuración local
+appsettings.Development.json
+launchSettings.json
+
+# Archivos de log
+*.log
+logs/
+
+# Archivos temporales
+*.tmp
+*.temp
+
+# Archivos de pruebas
+**/TestResults/
+**/*.Tests/
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# Docker
+Dockerfile*
+docker-compose*
+.dockerignore
+
+# Documentación
+README.md
+docs/
+
+# Otros
+*.md
+*.txt
+!requirements.txt
